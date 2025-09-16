@@ -1,0 +1,35 @@
+*{
+    align-content : center;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(211, 224, 235);
+}
+#title{
+    margin: 5px;
+    text-align: center;
+    font-style: italic;
+    text-shadow: black 1px 0px 1px;
+    font-size: 30px;
+}
+#text{
+    text-align: center;
+}
+
+#container{
+    text-align: center;
+}
+input{
+    background-color: rgb(166, 187, 206);
+    border-radius: 10px;
+    text-align: center;
+    padding: 10px 20px;
+}
+button{
+ 
+    padding: 10px 20px;
+    background-color: rgb(166, 187, 206);
+    border-radius: 10px;
+}
